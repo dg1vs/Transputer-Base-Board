@@ -1,6 +1,11 @@
 # For PCBs designed using KiCad: https://www.kicad.org/
 # Format documentation: https://kicad.org/help/file-formats/
 
+Output
+production
+.history
+*.kicad_prl
+
 # Temporary files
 *.000
 *.bak
@@ -35,9 +40,6 @@ fp-info-cache
 
 # Archived Backups (KiCad 6.0)
 **/*-backups/*.zip
-
-# Local git-based history (KiCad 9.0+)
-.history
 
 # Local project settings
 *.kicad_prl
