@@ -689,7 +689,7 @@
         "Ext_LinkOut",
         "Reset",
         "Analyse",
-        "Ext_NotError",
+        "Error",
         "LINK_T0_L0_IN",
         "LINK_T0_L0_OUT",
         "LINK_T0_L1_IN",
@@ -723,7 +723,14 @@
         "LINK_T3_L3_IN",
         "LINK_T3_L3_OUT",
         "Ext_NotReset",
-        "Ext_NotAnalyse"
+        "Ext_NotAnalyse",
+        "Ext_NotError",
+        "Up_NotReset",
+        "Up_NotAnalyse",
+        "Up_NotError",
+        "Down_NotReset",
+        "Down_NotAnalyse",
+        "Down_NotError"
       ]
     },
     "connection_grid_size": 50.0,
@@ -774,7 +781,7 @@
         "uuid": "12343f12-7a98-419f-8ba8-29be77ce6edd"
       }
     ],
-    "used_designators": "#PWR10,#PWR12-17,#PWR19-22,#PWR30-32,#PWR34-39,#PWR41-42,#PWR45-47,#PWR49-65,#PWR71-75,D2,J1,R42-43,U1,U3-5",
+    "used_designators": "#PWR10,#PWR12-17,#PWR19-22,#PWR30-32,#PWR34-39,#PWR41-42,#PWR45-47,#PWR49-65,#PWR71-78,D2-3,J1,R11-13,R42-43,U1,U3-6",
     "variants": []
   },
   "sheets": [
