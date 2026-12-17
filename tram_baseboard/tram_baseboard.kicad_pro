@@ -83,7 +83,7 @@
       },
       "rule_severities": {
         "annular_width": "error",
-        "clearance": "ignore",
+        "clearance": "error",
         "connection_width": "warning",
         "copper_edge_clearance": "warning",
         "copper_sliver": "warning",
@@ -781,7 +781,7 @@
         "uuid": "12343f12-7a98-419f-8ba8-29be77ce6edd"
       }
     ],
-    "used_designators": "#PWR5,#PWR7,#PWR10,#PWR12-17,#PWR19-23,#PWR25,#PWR30-39,#PWR41-42,#PWR45-47,#PWR49-67,#PWR71-81,C2-12,C30,D2-3,J1,R4-5,R10-16,R42-43,U1,U3-11",
+    "used_designators": "#FLG1,#PWR5,#PWR7,#PWR10,#PWR12-17,#PWR19-23,#PWR25,#PWR30-39,#PWR41-42,#PWR45-47,#PWR49-68,#PWR71-81,C2-12,C30,C50,C59-64,C500-504,D2-3,J1,JP3-8,JP11-12,R4-5,R10-17,R42-43,U1,U3-11",
     "variants": []
   },
   "sheets": [
